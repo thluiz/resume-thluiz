@@ -7,7 +7,7 @@
     "email": "contact@thluiz.com",
     "phone": "+55 021 97627 8160",
     "url": "https://resume.thluiz.com",
-    "summary": "Staff Engineer and Tech Lead with 20+ years designing, building, and operating distributed systems in C#/.NET, most of them in financial services: 11 years leading the engineering of a Brazilian foreign-exchange and payments broker (Central Bank integrations, PIX, remittances, prepaid cards), followed by five years as a BairesDev staff engineer and tech lead for US enterprise SaaS clients. Hands-on across the stack: .NET Core microservices with Entity Framework Core over SQL Server and PostgreSQL, event-driven integration with Kafka and Azure Service Bus, React/TypeScript front ends, and Kubernetes deployments with CI/CD and observability. Drives architecture decisions, code review standards, and TDD culture; mentors engineers across teams and works daily in English with US stakeholders. Uses LLM tooling (Claude, Cursor) to accelerate migrations and test coverage without lowering the quality bar.",
+    "summary": "Staff Engineer and Tech Lead with 20+ years designing, building, and operating distributed systems in C#/.NET, most of them in financial services: 11 years leading the engineering of a Brazilian foreign-exchange and payments broker (Central Bank integrations, PIX, remittances, prepaid cards), followed by five years as a BairesDev staff engineer and tech lead for US enterprise SaaS clients. Hands-on across the stack: .NET Core microservices with Entity Framework Core over SQL Server and PostgreSQL, event-driven integration with Kafka and Azure Service Bus, React/TypeScript front ends, serverless workflows on AWS Lambda and Step Functions, and Kubernetes deployments with CI/CD and observability. Drives architecture decisions, code review standards, and TDD culture; mentors engineers across teams and works daily in English with US stakeholders. Uses LLM tooling (Claude, Cursor) to accelerate migrations and test coverage without lowering the quality bar.",
     "location": {
       "city": "Rio de Janeiro",
       "countryCode": "BR",
@@ -145,7 +145,7 @@
     {
       "name": "Backend & Architecture",
       "level": "Master",
-      "keywords": ["C#", ".NET Core / ASP.NET Core", "Entity Framework Core", "Microservices", "Distributed Systems", "Event-Driven Architecture", "Kafka", "Azure Service Bus", "Domain-Driven Design", "REST / OpenAPI", "gRPC", "Monolith Decomposition (Strangler Fig)", "Background Jobs & Orchestration", "Serverless (Azure Functions, Durable Functions)", "Performance & Scalability"]
+      "keywords": ["C#", ".NET Core / ASP.NET Core", "Entity Framework Core", "Microservices", "Distributed Systems", "Event-Driven Architecture", "Kafka", "Azure Service Bus", "Domain-Driven Design", "REST / OpenAPI", "gRPC", "Monolith Decomposition (Strangler Fig)", "Background Jobs & Orchestration", "Serverless (Lambda, Step Functions, Azure Functions)", "Performance & Scalability"]
     },
     {
       "name": "Frontend",
@@ -155,7 +155,7 @@
     {
       "name": "Cloud & DevOps",
       "level": "Master",
-      "keywords": ["AWS (S3, CloudFront, IAM)", "Azure (Functions, Service Bus, Cosmos DB, DevOps)", "Kubernetes", "Argo CD", "Docker", "Terraform", "CI/CD (GitHub Actions, Azure DevOps, TeamCity)", "Observability (Grafana, Datadog)", "Linux", "nginx"]
+      "keywords": ["AWS (Lambda, Step Functions, S3, CloudFront, IAM)", "Azure (Functions, Service Bus, Cosmos DB, DevOps)", "Kubernetes", "Argo CD", "Docker", "Terraform", "CI/CD (GitHub Actions, Azure DevOps, TeamCity)", "Observability (Grafana, Datadog)", "Linux", "nginx"]
     },
     {
       "name": "Databases",
