@@ -8,271 +8,125 @@
   },
   "skills": [
     {
-      "title": "AI & Intelligent Systems",
-      "type": "tag",
-      "subskills": [
-        {
-          "name": "LLM"
-        },
-        {
-          "name": "LangChain"
-        },
-        {
-          "name": "Machine Learning"
-        },
-        {
-          "name": "Fine-tuning"
-        },
-        {
-          "name": "Claude API"
-        },
-        {
-          "name": "OpenAI API"
-        },
-        {
-          "name": "Gemini"
-        },
-        {
-          "name": "AI Agents & Orchestration"
-        },
-        {
-          "name": "RAG"
-        },
-        {
-          "name": "Prompt Engineering"
-        },
-        {
-          "name": "AI Pipeline Design"
-        },
-        {
-          "name": "MCP (Model Context Protocol)"
-        },
-        {
-          "name": "NLU/Intent Recognition"
-        },
-        {
-          "name": "AI-Augmented Development"
-        }
-      ]
-    },
-    {
       "title": "Backend & Architecture",
       "type": "tag",
       "subskills": [
-        {
-          "name": "Distributed Systems"
-        },
-        {
-          "name": "Microservices"
-        },
-        {
-          "name": "Event-Driven Architecture"
-        },
-        {
-          "name": "gRPC"
-        },
-        {
-          "name": "Message Queues"
-        },
-        {
-          "name": "Data Pipelines"
-        },
-        {
-          "name": "API Design (REST/OpenAPI)"
-        },
-        {
-          "name": "System Design at Scale"
-        },
-        {
-          "name": "Performance Optimization"
-        },
-        {
-          "name": "Scalability"
-        },
-        {
-          "name": "Job Orchestration"
-        },
-        {
-          "name": "Serverless"
-        }
+        { "name": "C#" },
+        { "name": ".NET Core / ASP.NET Core" },
+        { "name": "Entity Framework Core" },
+        { "name": "Microservices" },
+        { "name": "Distributed Systems" },
+        { "name": "Event-Driven Architecture" },
+        { "name": "Kafka" },
+        { "name": "Azure Service Bus" },
+        { "name": "Domain-Driven Design" },
+        { "name": "REST / OpenAPI" },
+        { "name": "gRPC" },
+        { "name": "Monolith Decomposition" },
+        { "name": "Job Orchestration" },
+        { "name": "Serverless" },
+        { "name": "Performance & Scalability" }
       ]
     },
     {
-      "title": "Languages",
+      "title": "Frontend",
       "type": "tag",
       "subskills": [
-        {
-          "name": "C#"
-        },
-        {
-          "name": "Go"
-        },
-        {
-          "name": "Python"
-        },
-        {
-          "name": "TypeScript"
-        },
-        {
-          "name": "F#"
-        },
-        {
-          "name": "JavaScript"
-        },
-        {
-          "name": "Elixir"
-        },
-        {
-          "name": "PowerShell"
-        }
-      ]
-    },
-    {
-      "title": "Frameworks & Runtimes",
-      "type": "tag",
-      "subskills": [
-        {
-          "name": ".Net Core"
-        },
-        {
-          "name": "ASP.Net"
-        },
-        {
-          "name": "Node.js"
-        },
-        {
-          "name": "Express"
-        },
-        {
-          "name": "Phoenix Framework"
-        },
-        {
-          "name": "Entity Framework"
-        },
-        {
-          "name": "Blazor"
-        },
-        {
-          "name": "React"
-        },
-        {
-          "name": "Angular"
-        }
+        { "name": "React" },
+        { "name": "TypeScript" },
+        { "name": "Micro-frontends" },
+        { "name": "Jest" },
+        { "name": "Cypress (E2E)" },
+        { "name": "Gatsby" },
+        { "name": "Tailwind CSS" },
+        { "name": "Angular" },
+        { "name": "Blazor" }
       ]
     },
     {
       "title": "Cloud & DevOps",
       "type": "tag",
       "subskills": [
-        {
-          "name": "Azure"
-        },
-        {
-          "name": "Azure Functions"
-        },
-        {
-          "name": "Durable Functions"
-        },
-        {
-          "name": "AWS"
-        },
-        {
-          "name": "GCP"
-        },
-        {
-          "name": "Docker"
-        },
-        {
-          "name": "Kubernetes/Argo CD"
-        },
-        {
-          "name": "CI/CD"
-        },
-        {
-          "name": "Terraform"
-        },
-        {
-          "name": "Observability"
-        },
-        {
-          "name": "GitHub Actions"
-        },
-        {
-          "name": "Linux"
-        },
-        {
-          "name": "nginx"
-        }
+        { "name": "AWS (S3, CloudFront, IAM)" },
+        { "name": "Azure" },
+        { "name": "Azure Functions" },
+        { "name": "Durable Functions" },
+        { "name": "Kubernetes" },
+        { "name": "Argo CD" },
+        { "name": "Docker" },
+        { "name": "Terraform" },
+        { "name": "CI/CD" },
+        { "name": "GitHub Actions" },
+        { "name": "Azure DevOps" },
+        { "name": "Observability (Grafana, Datadog)" },
+        { "name": "Linux" },
+        { "name": "nginx" }
       ]
     },
     {
       "title": "Databases",
       "type": "tag",
       "subskills": [
-        {
-          "name": "SQL Server"
-        },
-        {
-          "name": "PostgreSQL"
-        },
-        {
-          "name": "SQLite"
-        },
-        {
-          "name": "MongoDB"
-        },
-        {
-          "name": "Redis"
-        },
-        {
-          "name": "CosmosDB"
-        }
+        { "name": "SQL Server" },
+        { "name": "PostgreSQL" },
+        { "name": "MongoDB" },
+        { "name": "Azure Cosmos DB" },
+        { "name": "Redis" },
+        { "name": "SQLite" }
       ]
     },
     {
-      "title": "Technical Leadership",
+      "title": "Quality & Technical Leadership",
       "type": "tag",
       "subskills": [
-        {
-          "name": "Staff-Level Technical Leadership"
-        },
-        {
-          "name": "Technical Strategy"
-        },
-        {
-          "name": "Architecture & System Design"
-        },
-        {
-          "name": "Mentoring & Developer Growth"
-        },
-        {
-          "name": "TDD/DDD"
-        },
-        {
-          "name": "Cross-Team Influence"
-        },
-        {
-          "name": "Agile (Scrum, Kanban, XP)"
-        }
+        { "name": "Tech Lead / Staff-Level Leadership" },
+        { "name": "Architecture & System Design" },
+        { "name": "Code Review Standards" },
+        { "name": "TDD / Automated Testing" },
+        { "name": "Operational Readiness (SLOs, On-Call, DR)" },
+        { "name": "Mentoring & Developer Growth" },
+        { "name": "Technical Interviewing" },
+        { "name": "Agile (Scrum, Kanban, XP)" }
+      ]
+    },
+    {
+      "title": "AI-Augmented Engineering",
+      "type": "tag",
+      "subskills": [
+        { "name": "LLM APIs (Claude, OpenAI)" },
+        { "name": "AI-Assisted Development" },
+        { "name": "AI Agents & Orchestration" },
+        { "name": "RAG" },
+        { "name": "MCP" },
+        { "name": "LangChain" }
+      ]
+    },
+    {
+      "title": "Languages",
+      "type": "tag",
+      "subskills": [
+        { "name": "C#" },
+        { "name": "TypeScript" },
+        { "name": "JavaScript" },
+        { "name": "SQL" },
+        { "name": "F#" },
+        { "name": "Go" },
+        { "name": "Python" },
+        { "name": "Elixir" },
+        { "name": "PowerShell" }
       ]
     },
     {
       "title": "Hobbies",
       "type": "tag",
       "subskills": [
-        {
-          "name": "Kung Fu"
-        },
-        {
-          "name": "Painting"
-        },
-        {
-          "name": "Drawing"
-        }
+        { "name": "Kung Fu" },
+        { "name": "Painting" },
+        { "name": "Drawing" }
       ]
     }
   ],
-  "summary": "Staff-level engineer with 20+ years building and scaling high-performance backend systems across fintech, hospitality, and enterprise domains. Led architectural transformations — monolith-to-microservices, event-driven systems with message queues, and cloud-native CI/CD on Azure/Kubernetes. Builds LLM-powered agents, machine learning pipelines, and AI-augmented development workflows that multiply team productivity. Proven technical leader who drives TDD culture, cross-team technical strategy, and developer growth.",
+  "summary": "Staff Engineer and Tech Lead with 20+ years designing, building, and operating distributed systems in C#/.NET, most of them in financial services: 11 years leading the engineering of a Brazilian foreign-exchange and payments broker (Central Bank integrations, PIX, remittances, prepaid cards), followed by five years as a BairesDev staff engineer and tech lead for US enterprise SaaS clients. Hands-on across the stack: .NET Core microservices with Entity Framework Core over SQL Server and PostgreSQL, event-driven integration with Kafka and Azure Service Bus, React/TypeScript front ends, and Kubernetes deployments with CI/CD and observability. Drives architecture decisions, code review standards, and TDD culture; mentors engineers across teams and works daily in English with US stakeholders. Uses LLM tooling (Claude, Cursor) to accelerate migrations and test coverage without lowering the quality bar.",
   "education": [
     {
       "institution": "UCS - Cruzeiro do Sul University",
@@ -300,62 +154,63 @@
   ],
   "experience": [
     {
-      "role": "Staff Engineer, Tech Lead & Mentor",
-      "company": "Baires Dev",
-      "description": "Staff Engineer, Tech Lead, and Mentor working with backend systems and AI integration using Microsoft technologies (Azure, .Net, SQL Server), Go, Node.js, and cloud-native architectures.",
+      "role": "Staff Engineer & Tech Lead",
+      "company": "BairesDev",
+      "description": "Staff engineer and tech lead embedded in the engineering teams of US enterprise SaaS clients (field-service management platform, hospitality). Hands-on across .NET Core microservices, React/TypeScript front ends, Kubernetes, and CI/CD, working daily in English with US product and engineering stakeholders.",
       "achievements": {
         "title": "Some achievements:",
         "list": [
-        "Migrated legacy applications to microservice solutions with Azure Functions and event-driven patterns in record time;",
-        "Integrated LLM-based APIs (Claude, GPT) with LangChain patterns into product features and development pipelines, accelerating code review, documentation, and implementation;",
-        "AI-augmented development workflows that multiplied team productivity across multiple projects;",
-        "Designed observability and monitoring strategy for distributed microservices;",
-        "Automated API client generation for JavaScript with OpenAPI and DevOps, reducing frontend adoption time;",
-        "Introduced TDD culture from scratch — hundreds of tests covering critical paths, eliminating regressions in production;",
-        "Used Kubernetes/Argo CD with CI/CD pipelines and Terraform to automatically scale dockerized applications;",
-        "Received the R&D Spotlight Award for Q4 2021 at a key player in the hospitality industry;",
-        "Expanding end-to-end test coverage with Cypress using AI-assisted development (Claude/Cursor), accelerating test creation and maintenance across complex user flows;",
-        "Developing AI-assisted legacy displacement skills using the Strangler Fig pattern — leveraging Claude and Cursor to accelerate incremental migration of monolithic modules to modern microservices, with automated tests to keep replacement safe;",
-        "Mentoring developers to increase productivity across multiple clients;"
+          "Lead the decomposition of a large .NET monolith into bounded-context services for a US field-service SaaS platform: own the Pricebook domain decoupling roadmap (Accounting, Memberships, and Inventory modules), coordinating multi-PR delivery across teams and adding snapshot and unit coverage before each swap;",
+          "Own the Operational Readiness Review of the Pricebook services (monolith modules plus a data-science service on MongoDB): availability and p50/p99 latency alerts, dashboards, on-call routing, backup and DR verification across SQL Server, PostgreSQL, MongoDB, and blob storage, Kafka retry/replay gaps, and Kubernetes pod disruption budgets;",
+          "Implement and review React/TypeScript micro-frontend features (inline-edit grids, store-driven forms) and their Jest suites alongside the .NET Core and Entity Framework Core APIs behind them, enforcing accessibility and test coverage in code reviews;",
+          "Run the team's code review practice: structured PR reviews across backend, frontend, schema, and security dimensions, with findings posted inline and tracked to resolution;",
+          "Migrated legacy applications to event-driven microservices on Azure Functions and Service Bus in record time;",
+          "Introduced TDD culture from scratch: hundreds of tests covering critical paths, eliminating regressions in production;",
+          "Deployed dockerized services on Kubernetes with Argo CD, Terraform, and CI/CD pipelines, with automatic scaling;",
+          "Designed the observability and monitoring strategy for distributed microservices;",
+          "Automated OpenAPI-based TypeScript client generation in the DevOps pipeline, reducing frontend adoption time of new APIs;",
+          "Expanded end-to-end coverage with Cypress using AI-assisted development (Claude, Cursor), accelerating test creation and maintenance across complex user flows;",
+          "Developed AI-assisted legacy displacement workflows using the Strangler Fig pattern, with automated tests keeping each incremental replacement safe;",
+          "Integrated LLM APIs (Claude, GPT) into product features and development pipelines, accelerating code review, documentation, and implementation;",
+          "Received the R&D Spotlight Award for Q4 2021 at a key player in the hospitality industry;",
+          "Mentor engineers across client teams through BairesDev's formal mentoring program and serve as technical interviewer for backend hires."
         ]
       },
       "start": "03/2021",
       "end": ""
     },
     {
-      "role": "Backend Engineer & Technical Leader",
-      "company": "White Fox",
-      "description": "Backend engineer and technical leader for B&T, one of Brazil's most outstanding money exchange brokers. Led architectural evolution from monolith to microservices, financial system integrations, and early AI adoption using agile methodologies (Scrum, TDD, XP).",
+      "role": "Technical Leader & Backend Engineer, FX & Payments",
+      "company": "White Fox (B&T)",
+      "description": "Technical leader for the engineering of B&T, one of Brazil's leading foreign-exchange and international payments brokers: FX contracts, remittances, PIX and TED payments, prepaid multi-currency cards, and regulatory reporting to the Central Bank. Led the architecture evolution from an ASP.NET monolith to .NET microservices over message queues, with TDD, Scrum, and XP practices.",
       "achievements": {
         "title": "Some of our team achievements over this decade:",
         "list": [
-        "Maintained and evolved old monoliths, dividing them into microservices communicating through message queues (SQL/Azure ServiceBroker) to achieve scalability from dozens to thousands of requests per minute;",
-        "Integrated with different institutions like Bacen STA (Brazil's Central Bank messaging system), Receita Federal (Brazil's Federal Revenue Service), Brasil Pré-Pagos (Prepaid multi-currency Card);",
-        "Integrated payments and receipts from electronic transfers in Brazil (TED and PIX) and cryptocurrencies (Bitcoin);",
-        "Built Jarvis — an early AI agent using NLU (LUIS) to orchestrate multi-step business processes via natural language, a precursor to modern LLM-based agents;",
-        "Implemented a test culture (TDD) mitigating errors in deployments and eliminating regressions and bugs in production;",
-        "Automated deployments with Azure DevOps and management activities with Microsoft Bot Framework;",
-        "Implemented cross-domain libraries using F# to ensure encapsulation and implement the right DDD abstractions;",
-        "Migrated internal scheduling system to F# and Azure Functions, achieving performance optimization and reducing the cost of maintenance;",
-        "Taking advantage of F# expressiveness and elegance, enhanced the performance and maintainability of complex mathematical calculations;",
-        "Applied machine learning techniques for atypical transaction detection and compliance monitoring;",
-        "Ensured MonoRepos and Modular Monolithic applications work after 20 years, across multiple .Net versions, delivering value and customer happiness;",
-        "Ported ActiveWriter to Visual Studio 2017, 2019, and 2022 so the team can work with a modern setup even in legacy NHibernate applications;",
-        "Since 03/2021, continued as consultant for critical solutions and specifications;"
+          "Evolved a 20-year monolith into .NET microservices communicating through message queues (SQL Service Broker, Azure Service Bus), scaling from dozens to thousands of requests per minute;",
+          "Integrated regulated financial rails: Brazil's Central Bank messaging (Bacen STA), the Federal Revenue Service, PIX and TED electronic transfers, Bitcoin payments, and a prepaid multi-currency card issuer (Brasil Pré-Pagos);",
+          "Built payment and remittance flows for the retail FX mobile app, including PIX-funded MoneyGram remittances and contract settlement;",
+          "Applied machine learning techniques for atypical transaction detection and compliance monitoring;",
+          "Implemented TDD culture, eliminating regressions and bugs in production deployments;",
+          "Automated deployments with Azure DevOps and management activities with Microsoft Bot Framework;",
+          "Implemented cross-domain libraries in F# for proper DDD abstractions and encapsulation;",
+          "Migrated the internal scheduling system to F# and Azure Functions, improving performance and reducing maintenance cost;",
+          "Built Jarvis, an early AI agent using NLU (LUIS) to orchestrate multi-step business processes, a precursor to modern LLM-based agents;",
+          "Kept monorepos and modular monoliths running across 20 years and multiple .NET versions;",
+          "Since 03/2021, continued as consultant for critical solutions and specifications."
         ]
       },
       "start": "11/2009",
       "end": "03/2021"
     },
     {
-      "role": "Biztalk and Sharepoint Consultant",
+      "role": "BizTalk and SharePoint Consultant",
       "company": "Ecorp",
-      "description": "Senior consultant and developer in Microsoft BizTalk, SharePoint, SQL Server, ASP.NET working directly to customers from Rio de Janeiro (Light and L'Oreal) performing technical management, gathering requirements, application development, and SAP integrations maintenance (XI and PI modules).",
+      "description": "Senior consultant and developer in Microsoft BizTalk, SharePoint, SQL Server, and ASP.NET. Worked directly with Light and L'Oréal on technical management, requirements gathering, application development, and SAP integrations (XI and PI modules).",
       "achievements": {
         "title": "Key Achievements:",
         "list": [
-        "Implemented Biztalk integration between oracle problem system with SAP portable mobile gateway. This integration addressed all requests for external support from Light customers in Rio de Janeiro;",
-        "Automated the publishing of Light KPIs from Excel direct into the company's internal Sharepoint."
+          "Implemented BizTalk integration between an Oracle problem-tracking system and the SAP mobile gateway, handling all external support requests for Light customers in Rio de Janeiro;",
+          "Automated publishing of Light KPIs from Excel into the company's internal SharePoint."
         ]
       },
       "start": "01/2009",
@@ -364,12 +219,12 @@
     {
       "role": "Senior Developer",
       "company": "Oi - Accenture",
-      "description": "Maintenance of CRM System / ERP of the OI Tsunami project (SIA) and EPM (Sharepoint and Microsoft Project) with C# programming (Asp.Net and Desktop) using CCF, SQL Server and WCF; Systems optimizations and database management with Oracle and MS SQL Server. Also gathering requirements, negotiating deadlines, planning projects directly with the customers.",
+      "description": "Maintenance of CRM/ERP systems for the Oi Tsunami project (SIA) and EPM (SharePoint and Microsoft Project) with C# (ASP.NET and Desktop), SQL Server, WCF, and Oracle. Also gathered requirements, negotiated deadlines, and planned projects directly with customers.",
       "achievements": {
         "title": "Key Achievements:",
         "list": [
-        "Built M.A.R.T — a decision engine that, using external APIs for phone line quality testing, guided call-center operators through diagnostic workflows to resolve customer issues systematically;",
-        "Improved the performance of the monthly conciliation process of Oi (Batimento) 24x. It used to take up to 12 hours a month to finish and after optimization, it took less than 30 minutes."
+          "Built M.A.R.T, a decision engine using external phone-line quality APIs to guide call-center operators through diagnostic workflows;",
+          "Improved the monthly reconciliation process (Batimento) performance by 24x, from 12 hours to under 30 minutes."
         ]
       },
       "start": "11/2007",
@@ -378,14 +233,14 @@
     {
       "role": "Senior Developer & Team Leader",
       "company": "Always Web",
-      "description": "Programming in several languages (C#, VB, PHP, Javascript, ASP and even ActionScript) for Web and Desktop, database management (SQL SERVER, MYSQL and Oracle). Also working as a Project Manager and Team Leader creating functional and technical specifications for two teams between Rio de Janeiro and São Paulo. Our principal clients were Aliança do Brasil (Insurance company of Banco do Brasil), Cultura Inglesa (English School) and Thomson Edu.",
+      "description": "Programming in C#, VB, PHP, JavaScript, ASP, and ActionScript for Web and Desktop, with SQL Server, MySQL, and Oracle. Project manager and team leader writing functional and technical specifications for two teams between Rio de Janeiro and São Paulo. Clients: Aliança do Brasil (Banco do Brasil insurance), Cultura Inglesa, Thomson Edu.",
       "start": "06/2006",
       "end": "11/2007"
     },
     {
       "role": "Web Developer",
       "company": "AG Sistemas",
-      "description": "Web Developer working with PHP and ASP classic, developing and maintaining the Apligraf´s CRM/ERP for StockMarket. For Digipix, We developed their photographic revelation service for companies. This service is still in use in Brazilian e-commerces like B2W (Americanas.com, Submarino, Shoptime), Saraiva, Extra etc.",
+      "description": "Web developer with PHP and ASP Classic. Developed Apligraf's CRM/ERP for StockMarket and Digipix's photo printing service, still used by major Brazilian e-commerces (Americanas.com, Submarino, Shoptime, Saraiva, Extra).",
       "start": "11/2004",
       "end": "06/2006"
     }
@@ -400,17 +255,27 @@
       "url": "https://github.com/thluiz"
     }
   ],
-  "role": "Staff Backend Engineer & Technical Leader",
+  "role": "Staff Full Stack Engineer & Tech Lead | .NET Core · React · Cloud",
   "projects": {
     "title": "Side Projects",
-    "subtitle": "Building tools and systems beyond day-to-day work — from AI agents and distributed systems to developer community leadership.",
+    "subtitle": "Full-stack and infrastructure work beyond the day job: React front ends, TypeScript and Elixir services, AWS deployments, and AI tooling.",
     "projects": [
+      {
+        "name": "Static Publishing Stack on AWS",
+        "company": "Personal",
+        "start": "04/2026",
+        "technologies": "Gatsby, React, Tailwind CSS, AWS S3, CloudFront, CloudFront Functions, GitHub Actions",
+        "description": "Gatsby/React sites (this résumé and a research-notes site) served from S3 + CloudFront, deployed by GitHub Actions with layered cache policies and distribution invalidation (migrated from Azure Static Web Apps). Signed-URL file sharing with CloudFront Functions (HMAC) and S3 archives with pre-signed links.",
+        "links": [
+          { "title": "Visit Source Code", "url": "https://github.com/thluiz/resume-thluiz" }
+        ]
+      },
       {
         "name": "Vox-Intelligence — AI Gateway & LLM Router",
         "company": "Personal",
         "start": "06/2025",
         "technologies": "TypeScript, Bun, OpenAI-compatible API, Anthropic/OpenAI/Ollama/DeepSeek",
-        "description": "Multi-provider LLM gateway with intelligent routing, prompt caching for cost optimization (~75% token cost reduction), fallback chains to local models, and structured presets for content processing. Handles up to 1M characters per request with vision support and streaming.",
+        "description": "Multi-provider LLM gateway in TypeScript with intelligent routing, prompt caching for cost optimization (~75% token cost reduction), fallback chains to local models, and structured presets for content processing. Handles up to 1M characters per request with vision support and streaming.",
         "links": []
       },
       {
@@ -418,15 +283,7 @@
         "company": "Personal",
         "start": "06/2024",
         "technologies": "Elixir, Phoenix, Oban, SQLite, faster-whisper, Claude API, MCP",
-        "description": "End-to-end data pipeline with 8-stage orchestration: collection → GPU transcription → AI summarization → publishing. Intelligent GPU scheduler with time-based windows, CPU/GPU fallback, and concurrent job limits. MCP server for Claude Code integration.",
-        "links": []
-      },
-      {
-        "name": "Hermes-PT — AI Infrastructure Platform",
-        "company": "Personal",
-        "start": "01/2023",
-        "technologies": "WSL, Docker, Ollama, systemd, nginx, Python, Bun",
-        "description": "AI development platform running multiple microservices: LLM gateway (Vox-Intelligence), transcription service (Whisper-API with CUDA), notification gateway (GossipGate), health monitoring, and 13+ AI agent skills. Dynamic GPU scheduling across services.",
+        "description": "End-to-end data pipeline with 8-stage orchestration: collection, GPU transcription, AI summarization, publishing. Intelligent GPU scheduler with time-based windows, CPU/GPU fallback, and concurrent job limits. MCP server for Claude Code integration.",
         "links": []
       },
       {
@@ -434,45 +291,21 @@
         "company": "White Fox",
         "start": "09/2018",
         "end": "12/2022",
-        "technologies": "AI/NLU, Microsoft Bot Framework, LUIS, Node.js, TypeScript, SQL Server",
+        "technologies": "TypeScript, Node.js, Microsoft Bot Framework, LUIS, SQL Server",
         "descriptions": [
-          "Early AI agent using Natural Language Understanding (LUIS) to orchestrate multi-step business processes via conversational interface — a precursor to modern LLM-based agents. Jarvis handled scrum master activities, billing, planning, and repetitive tasks through Skype and Microsoft Teams.",
-          "His capabilities included search for tasks, projects, registering billing, check team velocity and common repetitive tasks like generate codes and valid documents (CPF/CEPs, CNPJs...);"
+          "Early AI agent using Natural Language Understanding (LUIS) to orchestrate multi-step business processes through a conversational interface, a precursor to modern LLM-based agents. Jarvis handled scrum master activities, billing, planning, and repetitive tasks through Skype and Microsoft Teams.",
+          "Its capabilities included searching tasks and projects, registering billing, checking team velocity, and common repetitive tasks such as generating codes and valid documents (CPF, CEP, CNPJ)."
         ],
         "links": [
           { "title": "Visit Source Code", "url": "https://github.com/thluiz/jarvis-whitefox" }
         ]
       },
       {
-        "name": "Vida Kung Fu — Podcast",
-        "company": "YouTube",
-        "start": "01/2023",
-        "end": "05/2025",
-        "technologies": "Audio/Video Production, Interviewing, Content Strategy, YouTube",
-        "description": "Host and producer of a martial arts podcast featuring in-depth interviews with masters, grandmasters, and practitioners across multiple Kung Fu lineages. 29 episodes across 3 seasons, including interviews in English and Portuguese. Built and managed the full production pipeline: recording, editing, publishing, and audience engagement.",
-        "links": [
-          { "title": "Visit YouTube Channel", "url": "https://youtube.com/@vidakungfu" }
-        ]
-      },
-      {
-        "name": "Elug |> RJ",
-        "company": "Meetup group",
-        "start": "2016",
-        "end": "2022",
-        "technologies": "Elixir, Phoenix Framework, OTP, Web RTC",
-        "description": "Co-organizer of Rio de Janeiro's Elixir meetup — built real-time distributed systems with the community. Led hands-on events including a real-time WebRTC audio/video chat and a multiplayer starship game using OTP supervision trees and Phoenix Channels.",
-        "links": [
-          { "title": "Visit Meet Up", "url": "https://www.meetup.com/elixir-rj/" },
-          { "title": "Visit 6th presentation", "url": "https://github.com/thluiz/sexto_elug_rj" },
-          { "title": "Visit 4th presentation", "url": "https://github.com/thluiz/quartoElugRJ" }
-        ]
-      },
-      {
-        "name": "SIG (Integrated Management System)",
+        "name": "SIG — Integrated Management System",
         "company": "MYVT MI.IM",
         "start": "11/2018",
         "technologies": "Node.js, TypeScript, Angular 2+, MS SQL Server",
-        "description": "Backend-driven CRM/ERP system with TypeScript (Node.js) handling business logic, multi-branch data synchronization, and real-time updates. Designed for multinational expansion to Angola and Miami.",
+        "description": "Full-stack CRM/ERP with a TypeScript/Node.js backend and an Angular 2+ front end, handling business logic, multi-branch data synchronization, and real-time updates. Designed for multinational expansion to Angola and Miami.",
         "links": [
           { "title": "Visit Back-End", "url": "https://github.com/thluiz/sam-apinode" }
         ]
@@ -483,10 +316,34 @@
         "start": "06/2019",
         "end": "2022",
         "technologies": "Gatsby, React, PWA",
-        "description": "Genesys SRD is a Gatsby PWA with some customizations for the publisher. They need an offline reference guide for their players. It uses a Vercel (now.js) integration to automatize its own publication. The best ideas are the simplest ones.",
+        "description": "Gatsby/React PWA for the publisher: an offline reference guide for tabletop RPG players, with automated publication through a Vercel (now.js) integration. The best ideas are the simplest ones.",
         "links": [
           { "title": "Visit Source Code", "url": "https://github.com/thluiz/genesys-srd" },
           { "title": "Visit Site", "url": "https://genesys-srd.grifo.now.sh/" }
+        ]
+      },
+      {
+        "name": "Elug |> RJ",
+        "company": "Meetup group",
+        "start": "2016",
+        "end": "2022",
+        "technologies": "Elixir, Phoenix Framework, OTP, Web RTC",
+        "description": "Co-organizer of Rio de Janeiro's Elixir meetup. Led hands-on events building real-time distributed systems with the community, including a WebRTC audio/video chat and a multiplayer starship game using OTP supervision trees and Phoenix Channels.",
+        "links": [
+          { "title": "Visit Meet Up", "url": "https://www.meetup.com/elixir-rj/" },
+          { "title": "Visit 6th presentation", "url": "https://github.com/thluiz/sexto_elug_rj" },
+          { "title": "Visit 4th presentation", "url": "https://github.com/thluiz/quartoElugRJ" }
+        ]
+      },
+      {
+        "name": "Vida Kung Fu — Podcast",
+        "company": "YouTube",
+        "start": "01/2023",
+        "end": "05/2025",
+        "technologies": "Audio/Video Production, Interviewing, Content Strategy, YouTube",
+        "description": "Host and producer of a martial arts podcast featuring in-depth interviews with masters, grandmasters, and practitioners across multiple Kung Fu lineages. 29 episodes across 3 seasons, including interviews in English and Portuguese, with the full production pipeline from recording to publishing.",
+        "links": [
+          { "title": "Visit YouTube Channel", "url": "https://youtube.com/@vidakungfu" }
         ]
       },
       {
@@ -495,7 +352,7 @@
         "start": "11/2006",
         "end": "01/2015",
         "technologies": "Ruby on Rails, AngularJs, Bootstrap, PostgreSql",
-        "description": "Web channel system. It used a Ruby on Rails application to upload, orchestrate, and encode videos in different formats for the web. The idea was to explore specific niches while granting fully control of content and audience. By the time they started YouTube was not lucrative and It was before his acquisition by google. They discontinued their principal project (Psicologica.TV - a psychology channel), after the YouTube/Facebook expansion. However, <a href='http://yehudim.tv' target='_blank' class='text-secondary-500'>Yehudim.TV</a> (a Jewish channel) still working and they sold <a href='http://itvision.tv' target='_blank' class='text-secondary-500'>ITVision.TV</a> (an IT corporate channel – that now has a more modern version)."
+        "description": "Web channel system: a Ruby on Rails application to upload, orchestrate, and encode videos in different formats for the web, exploring niche channels with full control of content and audience before YouTube became dominant. <a href='http://yehudim.tv' target='_blank' class='text-secondary-500'>Yehudim.TV</a> (a Jewish channel) is still running and <a href='http://itvision.tv' target='_blank' class='text-secondary-500'>ITVision.TV</a> (an IT corporate channel) was sold."
       }
     ]
   },
