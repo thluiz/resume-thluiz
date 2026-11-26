@@ -38,8 +38,10 @@ c = c.replace(/class=\"level intermediate svelte-10tjtrd\"/g, 'class=\"level mas
 // 3. Fix print layout
 c = c.replace(/@media print \{/, '@media print {\n  .level .bar { display: block !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }\n  .timeline-item, .language-entry, .interest-item { break-inside: avoid; page-break-inside: avoid; }\n  section.section:has(> #work) { break-before: page; page-break-before: always; }');
 
-// 4. Same green for Advanced and Master bars (Advanced is more saturated and draws the eye)
+// 4. Swap bar greens: Master gets the saturated green, Advanced the softer one
+//    (theme default is the opposite, which makes Advanced bars draw more attention than Master)
 c = c.replace(/--color-bar-advanced:\s*#5cb85c;/g, '--color-bar-advanced: #59c596;');
+c = c.replace(/--color-bar-master:\s*#59c596;/g, '--color-bar-master: #5cb85c;');
 
 // 5. Reduce print margins
 c = c.replace(/@page \{ margin: 1cm 1.4cm; \}/, '@page { margin: 0.5cm 1cm; }');
