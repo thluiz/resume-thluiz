@@ -36,7 +36,7 @@ c = c.replace(/class=\"level full proficiency svelte-10tjtrd\"/g, 'class=\"level
 c = c.replace(/class=\"level intermediate svelte-10tjtrd\"/g, 'class=\"level master svelte-10tjtrd\"');
 
 // 3. Fix print layout
-c = c.replace(/@media print \{/, '@media print {\n  .level .bar { display: block !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }\n  .timeline-item, .language-entry, .interest-item { break-inside: avoid; page-break-inside: avoid; }\n  section.section:has(> #work) { break-before: page; page-break-before: always; }');
+c = c.replace(/@media print \{/, '@media print {\n  .level .bar { display: block !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }\n  .language-entry, .interest-item { break-inside: avoid; page-break-inside: avoid; }\n  section.section > header, .timeline-item > header { break-after: avoid; page-break-after: avoid; }\n  .timeline-item li { break-inside: avoid; }');
 
 // 4. Swap bar greens: Master gets the saturated green, Advanced the softer one
 //    (theme default is the opposite, which makes Advanced bars draw more attention than Master)

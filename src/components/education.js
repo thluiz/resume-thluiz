@@ -22,9 +22,9 @@ const Education = ({ data }) => (
             <span> { item.institution } </span>            
           }
           </h3>
-          <p className="text-sm text-neutral-500 font-light">
+          { item.start && <p className="text-sm text-neutral-500 font-light">
             {item.start} - {item.end || "Present"}
-          </p>
+          </p> }
         </div>
       ))}
   </section>

@@ -11,148 +11,287 @@
       "title": "Backend & Architecture",
       "type": "tag",
       "subskills": [
-        { "name": "C#" },
-        { "name": ".NET Core / ASP.NET Core" },
-        { "name": "Entity Framework Core" },
-        { "name": "Microservices" },
-        { "name": "Distributed Systems" },
-        { "name": "Event-Driven Architecture" },
-        { "name": "Kafka" },
-        { "name": "Azure Service Bus" },
-        { "name": "Domain-Driven Design" },
-        { "name": "REST / OpenAPI" },
-        { "name": "gRPC" },
-        { "name": "Monolith Decomposition" },
-        { "name": "Job Orchestration" },
-        { "name": "Serverless" },
-        { "name": "Performance & Scalability" }
+        {
+          "name": "C#"
+        },
+        {
+          "name": ".NET Core / ASP.NET Core"
+        },
+        {
+          "name": "Entity Framework Core"
+        },
+        {
+          "name": "Microservices"
+        },
+        {
+          "name": "Distributed Systems"
+        },
+        {
+          "name": "Event-Driven Architecture"
+        },
+        {
+          "name": "Kafka"
+        },
+        {
+          "name": "Azure Service Bus"
+        },
+        {
+          "name": "Domain-Driven Design"
+        },
+        {
+          "name": "REST / OpenAPI"
+        },
+        {
+          "name": "gRPC"
+        },
+        {
+          "name": "Monolith Decomposition"
+        },
+        {
+          "name": "Job Orchestration"
+        },
+        {
+          "name": "Serverless"
+        },
+        {
+          "name": "Performance & Scalability"
+        }
       ]
     },
     {
       "title": "Frontend",
       "type": "tag",
       "subskills": [
-        { "name": "React" },
-        { "name": "TypeScript" },
-        { "name": "Micro-frontends" },
-        { "name": "Jest" },
-        { "name": "Cypress (E2E)" },
-        { "name": "Gatsby" },
-        { "name": "Tailwind CSS" },
-        { "name": "Angular" },
-        { "name": "Blazor" }
+        {
+          "name": "React"
+        },
+        {
+          "name": "TypeScript"
+        },
+        {
+          "name": "Micro-frontends"
+        },
+        {
+          "name": "Jest"
+        },
+        {
+          "name": "Cypress (E2E)"
+        },
+        {
+          "name": "Gatsby"
+        },
+        {
+          "name": "Tailwind CSS"
+        },
+        {
+          "name": "Angular"
+        },
+        {
+          "name": "Blazor"
+        }
       ]
     },
     {
       "title": "Cloud & DevOps",
       "type": "tag",
       "subskills": [
-        { "name": "Azure" },
-        { "name": "Azure Functions" },
-        { "name": "Durable Functions" },
-        { "name": "AWS" },
-        { "name": "AWS Lambda" },
-        { "name": "Step Functions" },
-        { "name": "S3 / CloudFront" },
-        { "name": "Kubernetes" },
-        { "name": "Argo CD" },
-        { "name": "Docker" },
-        { "name": "Terraform" },
-        { "name": "CI/CD" },
-        { "name": "GitHub Actions" },
-        { "name": "Azure DevOps" },
-        { "name": "Observability (Grafana, Datadog)" },
-        { "name": "Linux" },
-        { "name": "nginx" }
+        {
+          "name": "Azure"
+        },
+        {
+          "name": "Azure Functions"
+        },
+        {
+          "name": "Durable Functions"
+        },
+        {
+          "name": "AWS"
+        },
+        {
+          "name": "AWS Lambda"
+        },
+        {
+          "name": "Step Functions"
+        },
+        {
+          "name": "S3 / CloudFront"
+        },
+        {
+          "name": "Kubernetes"
+        },
+        {
+          "name": "Argo CD"
+        },
+        {
+          "name": "Docker"
+        },
+        {
+          "name": "Terraform"
+        },
+        {
+          "name": "CI/CD"
+        },
+        {
+          "name": "GitHub Actions"
+        },
+        {
+          "name": "Azure DevOps"
+        },
+        {
+          "name": "Observability (Grafana, Datadog)"
+        },
+        {
+          "name": "Linux"
+        },
+        {
+          "name": "nginx"
+        }
       ]
     },
     {
       "title": "Databases",
       "type": "tag",
       "subskills": [
-        { "name": "SQL Server" },
-        { "name": "PostgreSQL" },
-        { "name": "MongoDB" },
-        { "name": "Azure Cosmos DB" },
-        { "name": "Redis" },
-        { "name": "SQLite" }
+        {
+          "name": "SQL Server"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "MongoDB"
+        },
+        {
+          "name": "Azure Cosmos DB"
+        },
+        {
+          "name": "Redis"
+        },
+        {
+          "name": "SQLite"
+        }
       ]
     },
     {
       "title": "Quality & Technical Leadership",
       "type": "tag",
       "subskills": [
-        { "name": "Tech Lead / Staff-Level Leadership" },
-        { "name": "Architecture & System Design" },
-        { "name": "Code Review Standards" },
-        { "name": "TDD / Automated Testing" },
-        { "name": "Operational Readiness (SLOs, On-Call, DR)" },
-        { "name": "Mentoring & Developer Growth" },
-        { "name": "Technical Interviewing" },
-        { "name": "Agile (Scrum, Kanban, XP)" }
+        {
+          "name": "Tech Lead / Staff-Level Leadership"
+        },
+        {
+          "name": "Architecture & System Design"
+        },
+        {
+          "name": "Code Review Standards"
+        },
+        {
+          "name": "TDD / Automated Testing"
+        },
+        {
+          "name": "Operational Readiness (SLOs, On-Call, DR)"
+        },
+        {
+          "name": "Mentoring & Developer Growth"
+        },
+        {
+          "name": "Technical Interviewing"
+        },
+        {
+          "name": "Agile (Scrum, Kanban, XP)"
+        }
       ]
     },
     {
       "title": "AI-Augmented Engineering",
       "type": "tag",
       "subskills": [
-        { "name": "LLM APIs (Claude, OpenAI)" },
-        { "name": "AI-Assisted Development" },
-        { "name": "AI Agents & Orchestration" },
-        { "name": "RAG" },
-        { "name": "MCP" },
-        { "name": "LangChain" }
+        {
+          "name": "LLM APIs (Claude, OpenAI)"
+        },
+        {
+          "name": "AI-Assisted Development"
+        },
+        {
+          "name": "AI Agents & Orchestration"
+        },
+        {
+          "name": "RAG"
+        },
+        {
+          "name": "MCP"
+        },
+        {
+          "name": "LangChain"
+        }
       ]
     },
     {
       "title": "Languages",
       "type": "tag",
       "subskills": [
-        { "name": "C#" },
-        { "name": "TypeScript" },
-        { "name": "JavaScript" },
-        { "name": "SQL" },
-        { "name": "F#" },
-        { "name": "Go" },
-        { "name": "Python" },
-        { "name": "Elixir" },
-        { "name": "PowerShell" }
+        {
+          "name": "C#"
+        },
+        {
+          "name": "TypeScript"
+        },
+        {
+          "name": "JavaScript"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "F#"
+        },
+        {
+          "name": "Go"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Elixir"
+        },
+        {
+          "name": "PowerShell"
+        }
       ]
     },
     {
       "title": "Hobbies",
       "type": "tag",
       "subskills": [
-        { "name": "Kung Fu" },
-        { "name": "Painting" },
-        { "name": "Drawing" }
+        {
+          "name": "Kung Fu"
+        },
+        {
+          "name": "Painting"
+        },
+        {
+          "name": "Drawing"
+        }
       ]
     }
   ],
-  "summary": "Staff Engineer and Tech Lead with 20+ years designing, building, and operating distributed systems in C#/.NET, most of them in financial services: 11 years leading the engineering of a Brazilian foreign-exchange and payments broker (Central Bank integrations, PIX, remittances, prepaid cards), followed by five years as a BairesDev staff engineer and tech lead for US enterprise SaaS clients. Hands-on across the stack: .NET Core microservices with Entity Framework Core over SQL Server and PostgreSQL, event-driven integration with Kafka and Azure Service Bus, React/TypeScript front ends, serverless workflows on AWS Lambda and Step Functions, and Kubernetes deployments with CI/CD and observability. Drives architecture decisions, code review standards, and TDD culture; mentors engineers across teams and works daily in English with US stakeholders. Uses LLM tooling (Claude, Cursor) to accelerate migrations and test coverage without lowering the quality bar.",
+  "summary": "Staff Engineer and Tech Lead with 15+ years designing, building, and operating distributed systems in C#/.NET, most of them in financial services: 11 years leading the engineering of a Brazilian foreign-exchange and payments broker (Central Bank integrations, PIX, remittances, prepaid cards), followed by five years as a BairesDev staff engineer and tech lead for US enterprise SaaS clients. Hands-on across the stack: .NET Core microservices with Entity Framework Core over SQL Server and PostgreSQL, event-driven integration with Kafka and Azure Service Bus, React/TypeScript front ends, serverless workflows on AWS Lambda and Step Functions, and Kubernetes deployments with CI/CD and observability. Drives architecture decisions, code review standards, and TDD culture; mentors engineers across teams and works daily in English with US stakeholders. Uses LLM tooling (Claude, Cursor) to accelerate migrations and test coverage without lowering the quality bar.",
   "education": [
     {
       "institution": "UCS - Cruzeiro do Sul University",
       "institution_url": "https://www.cruzeirodosul.edu.br/",
       "degree": "Bachelor of Philosophy",
       "subtitle_degree": "Ethics, Politics, and Economics",
-      "start": "01/2023",
-      "end": "06/2026"
+      "start": "",
+      "end": ""
     },
     {
       "institution": "Instituto Julio Camacho",
       "institution_url": "https://juliocamacho.org",
       "degree": "Ving Tsun Kung Fu Master",
       "subtitle_degree": "",
-      "start": "2005",
-      "end": "2024"
-    },
-    {
-      "institution": "UERJ (Rio de Janeiro State University) ",
-      "institution_url": "https://en.wikipedia.org/wiki/Rio_de_Janeiro_State_University",
-      "degree": "Chemical Engineering",
-      "start": "2003",
-      "end": "2006 (Not completed)"
+      "start": "",
+      "end": ""
     }
   ],
   "experience": [
@@ -206,46 +345,11 @@
       "end": "03/2021"
     },
     {
-      "role": "BizTalk and SharePoint Consultant",
-      "company": "Ecorp",
-      "description": "Senior consultant and developer in Microsoft BizTalk, SharePoint, SQL Server, and ASP.NET. Worked directly with Light and L'Oréal on technical management, requirements gathering, application development, and SAP integrations (XI and PI modules).",
-      "achievements": {
-        "title": "Key Achievements:",
-        "list": [
-          "Implemented BizTalk integration between an Oracle problem-tracking system and the SAP mobile gateway, handling all external support requests for Light customers in Rio de Janeiro;",
-          "Automated publishing of Light KPIs from Excel into the company's internal SharePoint."
-        ]
-      },
-      "start": "01/2009",
-      "end": "11/2009"
-    },
-    {
-      "role": "Senior Developer",
-      "company": "Oi - Accenture",
-      "description": "Maintenance of CRM/ERP systems for the Oi Tsunami project (SIA) and EPM (SharePoint and Microsoft Project) with C# (ASP.NET and Desktop), SQL Server, WCF, and Oracle. Also gathered requirements, negotiated deadlines, and planned projects directly with customers.",
-      "achievements": {
-        "title": "Key Achievements:",
-        "list": [
-          "Built M.A.R.T, a decision engine using external phone-line quality APIs to guide call-center operators through diagnostic workflows;",
-          "Improved the monthly reconciliation process (Batimento) performance by 24x, from 12 hours to under 30 minutes."
-        ]
-      },
-      "start": "11/2007",
-      "end": "01/2009"
-    },
-    {
-      "role": "Senior Developer & Team Leader",
-      "company": "Always Web",
-      "description": "Programming in C#, VB, PHP, JavaScript, ASP, and ActionScript for Web and Desktop, with SQL Server, MySQL, and Oracle. Project manager and team leader writing functional and technical specifications for two teams between Rio de Janeiro and São Paulo. Clients: Aliança do Brasil (Banco do Brasil insurance), Cultura Inglesa, Thomson Edu.",
-      "start": "06/2006",
-      "end": "11/2007"
-    },
-    {
-      "role": "Web Developer",
-      "company": "AG Sistemas",
-      "description": "Web developer with PHP and ASP Classic. Developed Apligraf's CRM/ERP for StockMarket and Digipix's photo printing service, still used by major Brazilian e-commerces (Americanas.com, Submarino, Shoptime, Saraiva, Extra).",
+      "role": "Earlier roles: Senior Developer, Consultant & Team Leader",
+      "company": "Accenture (Oi), Ecorp, Always Web, AG Sistemas",
+      "description": "C#/ASP.NET, SQL Server, BizTalk, and SharePoint systems for telecom, utilities, insurance, and e-commerce clients: CRM/ERP maintenance, SAP integrations, batch performance work, and leadership of two teams between Rio de Janeiro and São Paulo.",
       "start": "11/2004",
-      "end": "06/2006"
+      "end": "11/2009"
     }
   ],
   "social": [
@@ -270,7 +374,10 @@
         "technologies": "Gatsby, React, Tailwind CSS, AWS S3, CloudFront, CloudFront Functions, GitHub Actions",
         "description": "Gatsby/React sites (this résumé and a research-notes site) served from S3 + CloudFront, deployed by GitHub Actions with layered cache policies and distribution invalidation (migrated from Azure Static Web Apps). Signed-URL file sharing with CloudFront Functions (HMAC) and S3 archives with pre-signed links.",
         "links": [
-          { "title": "Visit Source Code", "url": "https://github.com/thluiz/resume-thluiz" }
+          {
+            "title": "Visit Source Code",
+            "url": "https://github.com/thluiz/resume-thluiz"
+          }
         ]
       },
       {
@@ -300,7 +407,10 @@
           "Its capabilities included searching tasks and projects, registering billing, checking team velocity, and common repetitive tasks such as generating codes and valid documents (CPF, CEP, CNPJ)."
         ],
         "links": [
-          { "title": "Visit Source Code", "url": "https://github.com/thluiz/jarvis-whitefox" }
+          {
+            "title": "Visit Source Code",
+            "url": "https://github.com/thluiz/jarvis-whitefox"
+          }
         ]
       },
       {
@@ -310,7 +420,10 @@
         "technologies": "Node.js, TypeScript, Angular 2+, MS SQL Server",
         "description": "Full-stack CRM/ERP with a TypeScript/Node.js backend and an Angular 2+ front end, handling business logic, multi-branch data synchronization, and real-time updates. Designed for multinational expansion to Angola and Miami.",
         "links": [
-          { "title": "Visit Back-End", "url": "https://github.com/thluiz/sam-apinode" }
+          {
+            "title": "Visit Back-End",
+            "url": "https://github.com/thluiz/sam-apinode"
+          }
         ]
       },
       {
@@ -321,8 +434,14 @@
         "technologies": "Gatsby, React, PWA",
         "description": "Gatsby/React PWA for the publisher: an offline reference guide for tabletop RPG players, with automated publication through a Vercel (now.js) integration. The best ideas are the simplest ones.",
         "links": [
-          { "title": "Visit Source Code", "url": "https://github.com/thluiz/genesys-srd" },
-          { "title": "Visit Site", "url": "https://genesys-srd.grifo.now.sh/" }
+          {
+            "title": "Visit Source Code",
+            "url": "https://github.com/thluiz/genesys-srd"
+          },
+          {
+            "title": "Visit Site",
+            "url": "https://genesys-srd.grifo.now.sh/"
+          }
         ]
       },
       {
@@ -333,9 +452,18 @@
         "technologies": "Elixir, Phoenix Framework, OTP, Web RTC",
         "description": "Co-organizer of Rio de Janeiro's Elixir meetup. Led hands-on events building real-time distributed systems with the community, including a WebRTC audio/video chat and a multiplayer starship game using OTP supervision trees and Phoenix Channels.",
         "links": [
-          { "title": "Visit Meet Up", "url": "https://www.meetup.com/elixir-rj/" },
-          { "title": "Visit 6th presentation", "url": "https://github.com/thluiz/sexto_elug_rj" },
-          { "title": "Visit 4th presentation", "url": "https://github.com/thluiz/quartoElugRJ" }
+          {
+            "title": "Visit Meet Up",
+            "url": "https://www.meetup.com/elixir-rj/"
+          },
+          {
+            "title": "Visit 6th presentation",
+            "url": "https://github.com/thluiz/sexto_elug_rj"
+          },
+          {
+            "title": "Visit 4th presentation",
+            "url": "https://github.com/thluiz/quartoElugRJ"
+          }
         ]
       },
       {
@@ -346,16 +474,11 @@
         "technologies": "Audio/Video Production, Interviewing, Content Strategy, YouTube",
         "description": "Host and producer of a martial arts podcast featuring in-depth interviews with masters, grandmasters, and practitioners across multiple Kung Fu lineages. 29 episodes across 3 seasons, including interviews in English and Portuguese, with the full production pipeline from recording to publishing.",
         "links": [
-          { "title": "Visit YouTube Channel", "url": "https://youtube.com/@vidakungfu" }
+          {
+            "title": "Visit YouTube Channel",
+            "url": "https://youtube.com/@vidakungfu"
+          }
         ]
-      },
-      {
-        "name": ".TV",
-        "company": ".TV",
-        "start": "11/2006",
-        "end": "01/2015",
-        "technologies": "Ruby on Rails, AngularJs, Bootstrap, PostgreSql",
-        "description": "Web channel system: a Ruby on Rails application to upload, orchestrate, and encode videos in different formats for the web, exploring niche channels with full control of content and audience before YouTube became dominant. <a href='http://yehudim.tv' target='_blank' class='text-secondary-500'>Yehudim.TV</a> (a Jewish channel) is still running and <a href='http://itvision.tv' target='_blank' class='text-secondary-500'>ITVision.TV</a> (an IT corporate channel) was sold."
       }
     ]
   },

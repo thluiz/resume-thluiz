@@ -7,7 +7,7 @@
     "email": "contact@thluiz.com",
     "phone": "+55 021 97627 8160",
     "url": "https://resume.thluiz.com",
-    "summary": "Staff Engineer and Tech Lead with 20+ years designing, building, and operating distributed systems in C#/.NET, most of them in financial services: 11 years leading the engineering of a Brazilian foreign-exchange and payments broker (Central Bank integrations, PIX, remittances, prepaid cards), followed by five years as a BairesDev staff engineer and tech lead for US enterprise SaaS clients. Hands-on across the stack: .NET Core microservices with Entity Framework Core over SQL Server and PostgreSQL, event-driven integration with Kafka and Azure Service Bus, React/TypeScript front ends, serverless workflows on AWS Lambda and Step Functions, and Kubernetes deployments with CI/CD and observability. Drives architecture decisions, code review standards, and TDD culture; mentors engineers across teams and works daily in English with US stakeholders. Uses LLM tooling (Claude, Cursor) to accelerate migrations and test coverage without lowering the quality bar.",
+    "summary": "Staff Engineer and Tech Lead with 15+ years designing, building, and operating distributed systems in C#/.NET, most of them in financial services: 11 years leading the engineering of a Brazilian foreign-exchange and payments broker (Central Bank integrations, PIX, remittances, prepaid cards), followed by five years as a BairesDev staff engineer and tech lead for US enterprise SaaS clients. Hands-on across the stack: .NET Core microservices with Entity Framework Core over SQL Server and PostgreSQL, event-driven integration with Kafka and Azure Service Bus, React/TypeScript front ends, serverless workflows on AWS Lambda and Step Functions, and Kubernetes deployments with CI/CD and observability. Drives architecture decisions, code review standards, and TDD culture; mentors engineers across teams and works daily in English with US stakeholders. Uses LLM tooling (Claude, Cursor) to accelerate migrations and test coverage without lowering the quality bar.",
     "location": {
       "city": "Rio de Janeiro",
       "countryCode": "BR",
@@ -71,40 +71,11 @@
       ]
     },
     {
-      "name": "Ecorp",
-      "position": "BizTalk and SharePoint Consultant",
-      "startDate": "2009-01-01",
-      "endDate": "2009-11-01",
-      "summary": "Senior consultant and developer in Microsoft BizTalk, SharePoint, SQL Server, and ASP.NET. Worked directly with Light and L'Oréal on technical management, requirements gathering, and SAP integrations.",
-      "highlights": [
-        "Implemented BizTalk integration between an Oracle problem-tracking system and the SAP mobile gateway, handling all external support requests for Light customers in Rio de Janeiro",
-        "Automated publishing of Light KPIs from Excel into the company's internal SharePoint"
-      ]
-    },
-    {
-      "name": "Oi - Accenture",
-      "position": "Senior Developer",
-      "startDate": "2007-11-01",
-      "endDate": "2009-01-01",
-      "summary": "Maintenance of CRM/ERP systems for the Oi Tsunami project (SIA) and EPM with C# (ASP.NET and Desktop), SQL Server, WCF, and Oracle.",
-      "highlights": [
-        "Built M.A.R.T, a decision engine using external phone-line quality APIs to guide call-center operators through diagnostic workflows",
-        "Improved the monthly reconciliation process (Batimento) performance by 24x, from 12 hours to under 30 minutes"
-      ]
-    },
-    {
-      "name": "Always Web",
-      "position": "Senior Developer & Team Leader",
-      "startDate": "2006-06-01",
-      "endDate": "2007-11-01",
-      "summary": "Programming in C#, VB, PHP, JavaScript, ASP, and ActionScript. Project manager and team leader for two teams between Rio de Janeiro and São Paulo. Clients: Aliança do Brasil (Banco do Brasil), Cultura Inglesa, Thomson Edu."
-    },
-    {
-      "name": "AG Sistemas",
-      "position": "Web Developer",
+      "name": "Accenture (Oi), Ecorp, Always Web, AG Sistemas",
+      "position": "Earlier roles: Senior Developer, Consultant & Team Leader",
       "startDate": "2004-11-01",
-      "endDate": "2006-06-01",
-      "summary": "Web developer with PHP and ASP Classic. Developed Apligraf's CRM/ERP for StockMarket and Digipix's photo printing service, still used by major Brazilian e-commerces (Americanas.com, Submarino, Shoptime, Saraiva, Extra)."
+      "endDate": "2009-11-01",
+      "summary": "C#/ASP.NET, SQL Server, BizTalk, and SharePoint systems for telecom, utilities, insurance, and e-commerce clients: CRM/ERP maintenance, SAP integrations, batch performance work, and leadership of two teams between Rio de Janeiro and São Paulo."
     }
   ],
   "education": [
@@ -112,25 +83,13 @@
       "institution": "UCS - Cruzeiro do Sul University",
       "url": "https://www.cruzeirodosul.edu.br/",
       "area": "in Ethics, Politics, and Economics",
-      "studyType": "Bachelor of Philosophy",
-      "startDate": "2023-01-01",
-      "endDate": "2026-06-01"
+      "studyType": "Bachelor of Philosophy"
     },
     {
       "institution": "Instituto Julio Camacho",
       "url": "https://juliocamacho.org",
       "area": "of Ving Tsun Kung Fu",
-      "studyType": "Master",
-      "startDate": "2005-01-01",
-      "endDate": "2024-01-01"
-    },
-    {
-      "institution": "UERJ (Rio de Janeiro State University)",
-      "url": "https://en.wikipedia.org/wiki/Rio_de_Janeiro_State_University",
-      "area": "(not completed)",
-      "studyType": "Chemical Engineering",
-      "startDate": "2003-01-01",
-      "endDate": "2006-01-01"
+      "studyType": "Master"
     }
   ],
   "awards": [
@@ -145,37 +104,107 @@
     {
       "name": "Backend & Architecture",
       "level": "Master",
-      "keywords": ["C#", ".NET Core / ASP.NET Core", "Entity Framework Core", "Microservices", "Distributed Systems", "Event-Driven Architecture", "Kafka", "Azure Service Bus", "Domain-Driven Design", "REST / OpenAPI", "gRPC", "Monolith Decomposition (Strangler Fig)", "Background Jobs & Orchestration", "Serverless (Azure Functions, Lambda, Step Functions)", "Performance & Scalability"]
+      "keywords": [
+        "C#",
+        ".NET Core / ASP.NET Core",
+        "Entity Framework Core",
+        "Microservices",
+        "Distributed Systems",
+        "Event-Driven Architecture",
+        "Kafka",
+        "Azure Service Bus",
+        "Domain-Driven Design",
+        "REST / OpenAPI",
+        "gRPC",
+        "Monolith Decomposition (Strangler Fig)",
+        "Background Jobs & Orchestration",
+        "Serverless (Azure Functions, Lambda, Step Functions)",
+        "Performance & Scalability"
+      ]
     },
     {
       "name": "Frontend",
       "level": "Advanced",
-      "keywords": ["React", "TypeScript", "Micro-frontends", "Jest", "Cypress (E2E)", "Gatsby", "Tailwind CSS", "Angular", "Blazor"]
+      "keywords": [
+        "React",
+        "TypeScript",
+        "Micro-frontends",
+        "Jest",
+        "Cypress (E2E)",
+        "Gatsby",
+        "Tailwind CSS",
+        "Angular",
+        "Blazor"
+      ]
     },
     {
       "name": "Cloud & DevOps",
       "level": "Master",
-      "keywords": ["Azure (Functions, Service Bus, Cosmos DB, DevOps)", "AWS (Lambda, Step Functions, S3, CloudFront, IAM)", "Kubernetes", "Argo CD", "Docker", "Terraform", "CI/CD (GitHub Actions, Azure DevOps, TeamCity)", "Observability (Grafana, Datadog)", "Linux", "nginx"]
+      "keywords": [
+        "Azure (Functions, Service Bus, Cosmos DB, DevOps)",
+        "AWS (Lambda, Step Functions, S3, CloudFront, IAM)",
+        "Kubernetes",
+        "Argo CD",
+        "Docker",
+        "Terraform",
+        "CI/CD (GitHub Actions, Azure DevOps, TeamCity)",
+        "Observability (Grafana, Datadog)",
+        "Linux",
+        "nginx"
+      ]
     },
     {
       "name": "Databases",
       "level": "Master",
-      "keywords": ["SQL Server", "PostgreSQL", "MongoDB", "Azure Cosmos DB", "Redis", "SQLite"]
+      "keywords": [
+        "SQL Server",
+        "PostgreSQL",
+        "MongoDB",
+        "Azure Cosmos DB",
+        "Redis",
+        "SQLite"
+      ]
     },
     {
       "name": "Quality & Technical Leadership",
       "level": "Master",
-      "keywords": ["Tech Lead / Staff-Level Leadership", "Architecture & System Design", "Code Review Standards", "TDD / Automated Testing", "Operational Readiness (SLOs, On-Call, DR)", "Mentoring & Developer Growth", "Technical Interviewing", "Agile (Scrum, Kanban, XP)"]
+      "keywords": [
+        "Tech Lead / Staff-Level Leadership",
+        "Architecture & System Design",
+        "Code Review Standards",
+        "TDD / Automated Testing",
+        "Operational Readiness (SLOs, On-Call, DR)",
+        "Mentoring & Developer Growth",
+        "Technical Interviewing",
+        "Agile (Scrum, Kanban, XP)"
+      ]
     },
     {
       "name": "AI-Augmented Engineering",
       "level": "Advanced",
-      "keywords": ["LLM APIs (Claude, OpenAI)", "AI-Assisted Development (Claude Code, Cursor)", "AI Agents & Orchestration", "RAG", "MCP", "LangChain"]
+      "keywords": [
+        "LLM APIs (Claude, OpenAI)",
+        "AI-Assisted Development (Claude Code, Cursor)",
+        "AI Agents & Orchestration",
+        "RAG",
+        "MCP",
+        "LangChain"
+      ]
     },
     {
       "name": "Languages",
       "level": "Master",
-      "keywords": ["C#", "TypeScript", "JavaScript", "SQL", "F#", "Go", "Python", "Elixir", "PowerShell"]
+      "keywords": [
+        "C#",
+        "TypeScript",
+        "JavaScript",
+        "SQL",
+        "F#",
+        "Go",
+        "Python",
+        "Elixir",
+        "PowerShell"
+      ]
     }
   ],
   "languages": [
@@ -190,16 +219,6 @@
     {
       "language": "Spanish",
       "fluency": "Intermediate"
-    }
-  ],
-  "interests": [
-    {
-      "name": "Martial Arts",
-      "keywords": ["Ving Tsun Kung Fu Master"]
-    },
-    {
-      "name": "Arts",
-      "keywords": ["Painting", "Drawing"]
     }
   ],
   "projects": [
@@ -274,12 +293,6 @@
       "endDate": "2025-05-01",
       "description": "Host and producer of a martial arts podcast: 29 episodes across 3 seasons, with interviews in English and Portuguese, and the full production pipeline from recording to publishing.",
       "url": "https://youtube.com/@vidakungfu"
-    },
-    {
-      "name": ".TV — Video Channel Platform",
-      "startDate": "2006-11-01",
-      "endDate": "2015-01-01",
-      "description": "Ruby on Rails and PostgreSQL application to upload, orchestrate, and encode videos for the web, with an AngularJS front end. Ran multiple niche channels before YouTube's dominance."
     }
   ]
 }
