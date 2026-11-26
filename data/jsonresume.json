@@ -145,7 +145,7 @@
     {
       "name": "Backend & Architecture",
       "level": "Master",
-      "keywords": ["C#", ".NET Core / ASP.NET Core", "Entity Framework Core", "Microservices", "Distributed Systems", "Event-Driven Architecture", "Kafka", "Azure Service Bus", "Domain-Driven Design", "REST / OpenAPI", "gRPC", "Monolith Decomposition (Strangler Fig)", "Background Jobs & Orchestration", "Serverless (Lambda, Step Functions, Azure Functions)", "Performance & Scalability"]
+      "keywords": ["C#", ".NET Core / ASP.NET Core", "Entity Framework Core", "Microservices", "Distributed Systems", "Event-Driven Architecture", "Kafka", "Azure Service Bus", "Domain-Driven Design", "REST / OpenAPI", "gRPC", "Monolith Decomposition (Strangler Fig)", "Background Jobs & Orchestration", "Serverless (Azure Functions, Lambda, Step Functions)", "Performance & Scalability"]
     },
     {
       "name": "Frontend",
@@ -155,7 +155,7 @@
     {
       "name": "Cloud & DevOps",
       "level": "Master",
-      "keywords": ["AWS (Lambda, Step Functions, S3, CloudFront, IAM)", "Azure (Functions, Service Bus, Cosmos DB, DevOps)", "Kubernetes", "Argo CD", "Docker", "Terraform", "CI/CD (GitHub Actions, Azure DevOps, TeamCity)", "Observability (Grafana, Datadog)", "Linux", "nginx"]
+      "keywords": ["Azure (Functions, Service Bus, Cosmos DB, DevOps)", "AWS (Lambda, Step Functions, S3, CloudFront, IAM)", "Kubernetes", "Argo CD", "Docker", "Terraform", "CI/CD (GitHub Actions, Azure DevOps, TeamCity)", "Observability (Grafana, Datadog)", "Linux", "nginx"]
     },
     {
       "name": "Databases",
