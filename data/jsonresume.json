@@ -149,7 +149,7 @@
     },
     {
       "name": "Frontend",
-      "level": "Advanced",
+      "level": "Master",
       "keywords": ["React", "TypeScript", "Micro-frontends", "Jest", "Cypress (E2E)", "Gatsby", "Tailwind CSS", "Angular", "Blazor"]
     },
     {
@@ -169,7 +169,7 @@
     },
     {
       "name": "AI-Augmented Engineering",
-      "level": "Advanced",
+      "level": "Master",
       "keywords": ["LLM APIs (Claude, OpenAI)", "AI-Assisted Development (Claude Code, Cursor)", "AI Agents & Orchestration", "RAG", "MCP", "LangChain"]
     },
     {
